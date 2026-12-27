@@ -164,7 +164,7 @@ jobs:
       - name: Install MySQL
         uses: shogo82148/actions-setup-mysql@v1
         with:
-          mysql-version: "9.0"
+          mysql-version: "9.7"
 
       - name: Set up test database
         run: mysql -u root < ./sql/schema.sql
@@ -211,7 +211,7 @@ jobs:
       - name: Install MySQL
         uses: shogo82148/actions-setup-mysql@v1
         with:
-          mysql-version: "9.0"
+          mysql-version: "9.7"
 
       - name: Set up test database
         run: mysql -u root < ./sql/schema.sql
@@ -258,7 +258,7 @@ jobs:
       - name: Install MySQL
         uses: shogo82148/actions-setup-mysql@v1
         with:
-          mysql-version: "9.0"
+          mysql-version: "9.7"
 
       - name: Set up test database
         run: mysql -u root < ./sql/schema.sql
@@ -308,7 +308,7 @@ jobs:
       - name: Install MySQL
         uses: shogo82148/actions-setup-mysql@v1
         with:
-          mysql-version: "9.0"
+          mysql-version: "9.7"
 
       - name: Set up test database
         run: mysql -u root < ./sql/schema.sql
@@ -376,7 +376,7 @@ jobs:
       - name: Install MySQL
         uses: shogo82148/actions-setup-mysql@v1
         with:
-          mysql-version: "9.0"
+          mysql-version: "9.7"
 
       - name: Set up test database
         run: mysql -u root < ./sql/schema.sql
