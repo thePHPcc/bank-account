@@ -26,6 +26,7 @@
     },
     "require-dev": {
         "giorgiosironi/eris": "^1.0",
+        "phpunit/phpunit": "^13.5.6",
         "sebastian/csv-parser": "^2.0.0"
     },
     "autoload": {
