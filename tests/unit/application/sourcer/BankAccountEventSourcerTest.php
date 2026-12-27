@@ -123,7 +123,7 @@ final class BankAccountEventSourcerTest extends TestCase
             Generators::oneOf(
                 Generators::associative([
                     'type'   => Generators::constant(AccountClosedEvent::class),
-                    'amount' => null,
+                    'amount' => Generators::constant(null),
                 ]),
                 Generators::associative([
                     'type'   => Generators::constant(MoneyDepositedEvent::class),

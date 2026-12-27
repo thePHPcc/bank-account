@@ -4,24 +4,27 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "33e4497a0bba19bd900f73713fad305f",
+    "content-hash": "3902b59e2ffe5087bab426f9deac8908",
     "packages": [
         {
             "name": "sebastian/csv-parser",
-            "version": "2.0.0",
+            "version": "2.0.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/sebastianbergmann/csv-parser.git",
-                "reference": "c3e5e7085019ba05a6ea0aaa43f987762864ae6f"
+                "reference": "4748ce8334ab28d80d81f6c3c1cbe1463222b642"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/sebastianbergmann/csv-parser/zipball/c3e5e7085019ba05a6ea0aaa43f987762864ae6f",
-                "reference": "c3e5e7085019ba05a6ea0aaa43f987762864ae6f",
+                "url": "https://api.github.com/repos/sebastianbergmann/csv-parser/zipball/4748ce8334ab28d80d81f6c3c1cbe1463222b642",
+                "reference": "4748ce8334ab28d80d81f6c3c1cbe1463222b642",
                 "shasum": ""
             },
             "require": {
                 "php": ">=8.4"
+            },
+            "require-dev": {
+                "phpunit/phpunit": "^13.4.8"
             },
             "type": "library",
             "extra": {
@@ -50,7 +53,7 @@
             "support": {
                 "issues": "https://github.com/sebastianbergmann/csv-parser/issues",
                 "security": "https://github.com/sebastianbergmann/csv-parser/security/policy",
-                "source": "https://github.com/sebastianbergmann/csv-parser/tree/2.0.0"
+                "source": "https://github.com/sebastianbergmann/csv-parser/tree/2.0.1"
             },
             "funding": [
                 {
@@ -66,7 +69,8 @@
                     "type": "thanks_dev"
                 }
             ],
-            "time": "2025-05-14T06:23:39+00:00"
+            "time": "2026-12-04T10:49:33+00:00",
+            "published-time": "2026-12-04T10:50:04+00:00"
         },
         {
             "name": "sebastian/mysqli-wrapper",
@@ -199,16 +203,16 @@
     "packages-dev": [
         {
             "name": "giorgiosironi/eris",
-            "version": "1.0.0",
+            "version": "1.4.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/giorgiosironi/eris.git",
-                "reference": "ffc757f08710b2b8fb1b30cff7b1cf48f5aba11d"
+                "reference": "5dd44cfdb82ef1f05b577e5932ccc95584398953"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/giorgiosironi/eris/zipball/ffc757f08710b2b8fb1b30cff7b1cf48f5aba11d",
-                "reference": "ffc757f08710b2b8fb1b30cff7b1cf48f5aba11d",
+                "url": "https://api.github.com/repos/giorgiosironi/eris/zipball/5dd44cfdb82ef1f05b577e5932ccc95584398953",
+                "reference": "5dd44cfdb82ef1f05b577e5932ccc95584398953",
                 "shasum": ""
             },
             "require": {
@@ -216,16 +220,14 @@
             },
             "require-dev": {
                 "friendsofphp/php-cs-fixer": "^3.0",
-                "ilario-pierbattista/reverse-regex": "^0.4.0",
-                "phpstan/phpstan": "^1.10",
-                "phpunit/phpunit": "^10.0.4",
-                "psalm/phar": "^5.4",
-                "rector/rector": "^0.18",
+                "ilario-pierbattista/reverse-regex": "^0.7.0 || ^0.8.0",
+                "phpstan/phpstan": "^2.0",
+                "phpunit/phpunit": "^10.0.4 || ^11.0 || ^12.0 || ^13.0",
+                "rector/rector": "^2.0",
                 "sebastian/comparator": ">=2.1.3"
             },
             "suggest": {
-                "icomefromthenet/reverse-regex": "v0.0.6.3 for the regex() Generator",
-                "ilario-pierbattista/reverse-regex": "0.3.1 for the regex() Generator (alternative to icomefromthenet/reverse-regex) ",
+                "ilario-pierbattista/reverse-regex": "^0.7.0 || ^0.8.0 for the regex() Generator",
                 "phpunit/phpunit": "Standard way to run generated test cases"
             },
             "type": "library",
@@ -258,9 +260,10 @@
             "description": "PHP library for property-based testing. Integrates with PHPUnit.",
             "support": {
                 "issues": "https://github.com/giorgiosironi/eris/issues",
-                "source": "https://github.com/giorgiosironi/eris/tree/1.0.0"
+                "source": "https://github.com/giorgiosironi/eris/tree/1.4.0"
             },
-            "time": "2024-12-07T08:21:20+00:00"
+            "time": "2026-12-07T10:04:06+00:00",
+            "published-time": "2026-12-07T10:05:37+00:00"
         },
         {
             "name": "nikic/php-parser",
