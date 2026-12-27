@@ -7,6 +7,7 @@ use function array_merge;
 use function array_unique;
 use function array_values;
 use function assert;
+use function exec;
 use function in_array;
 use function is_array;
 use function json_decode;
@@ -180,6 +181,10 @@ final class Extension implements ExtensionInterface
             return;
         }
 
+        if (!$this->isGraphvizAvailable()) {
+            return;
+        }
+
         $useCases = [];
 
         foreach ($this->tests as $test) {
@@ -204,5 +209,12 @@ final class Extension implements ExtensionInterface
             ),
             $useCases,
         );
+    }
+
+    private function isGraphvizAvailable(): bool
+    {
+        exec('dot -V > /dev/null 2>&1', result_code: $resultCode);
+
+        return $resultCode === 0;
     }
 }
